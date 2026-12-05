@@ -1,0 +1,1 @@
+{"description":"One-sentence Moon restaurant review: two stars for the Sea of Tranquility dining room — a $480 tasting menu under an Earthrise, one seating that lasts 14 days, and a duck that went cold on day 3.","license":"MIT","main":"main.ts","name":"makefun-moon-restaurant-review","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
